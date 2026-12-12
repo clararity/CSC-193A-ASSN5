@@ -8,5 +8,5 @@ function onFancyShmancy() {
 }
 
 function onBoring() {
-    alert("Fancy world!")
+    alert("Boring world!")
 }
