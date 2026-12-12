@@ -1,4 +1,3 @@
-
 function onBiggerClick() {
     document.getElementById("textbox").style.fontSize = "4em";
 }
@@ -6,6 +5,8 @@ function onBiggerClick() {
 function onFancyShmancy() {
     if(document.getElementById("fancy").checked) {
         document.getElementById("textbox").style.fontWeight = "bold";
+        document.getElementById("textbox").style.color = "blue";
+        document.getElementById("textbox").style.textDecoration = "underline";
     }
 }
 
