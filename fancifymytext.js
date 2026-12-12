@@ -10,5 +10,7 @@ function onFancyShmancy() {
 }
 
 function onBoring() {
-    alert("Boring world!")
+    if(document.getElementById("boring").checked) {
+        document.getElementById("textbox").style.fontWeight = "normal";
+    }
 }
