@@ -4,7 +4,9 @@ function onBiggerClick() {
 }
 
 function onFancyShmancy() {
-    alert("Fancy world!")
+    if(document.getElementById("fancy").checked) {
+        document.getElementById("textbox").style.fontWeight = "bold";
+    }
 }
 
 function onBoring() {
