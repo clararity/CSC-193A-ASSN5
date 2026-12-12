@@ -15,3 +15,9 @@ function onBoring() {
         document.getElementById("textbox").style.fontWeight = "normal";
     }
 }
+function onMoo() {
+    const inputText = document.getElementById("textbox").value;
+    const capitalInputText = inputText.toUpperCase();
+    document.getElementById("textbox").value = capitalInputText;
+    
+}
