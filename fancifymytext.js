@@ -17,7 +17,9 @@ function onBoring() {
 }
 function onMoo() {
     const inputText = document.getElementById("textbox").value;
-    const capitalInputText = inputText.toUpperCase();
+    var capitalInputText = inputText.toUpperCase();
+    var sentences = capitalInputText.split(".")
+    capitalInputText = sentences.join("-Moo.");
     document.getElementById("textbox").value = capitalInputText;
-    
+
 }
