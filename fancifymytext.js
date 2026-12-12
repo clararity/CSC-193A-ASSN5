@@ -1,4 +1,12 @@
 
 function onBiggerClick() {
-    alert("Hello, world!");
+    document.getElementById("textbox").style.fontSize = "4em";
+}
+
+function onFancyShmancy() {
+    alert("Fancy world!")
+}
+
+function onBoring() {
+    alert("Fancy world!")
 }
